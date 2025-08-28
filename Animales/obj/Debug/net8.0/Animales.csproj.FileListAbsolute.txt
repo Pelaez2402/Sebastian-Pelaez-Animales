@@ -1,0 +1,15 @@
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\bin\Debug\net8.0\Animales.exe
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\bin\Debug\net8.0\Animales.deps.json
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\bin\Debug\net8.0\Animales.runtimeconfig.json
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\bin\Debug\net8.0\Animales.dll
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\bin\Debug\net8.0\Animales.pdb
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.AssemblyInfoInputs.cache
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.AssemblyInfo.cs
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.csproj.CoreCompileInputs.cache
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.sourcelink.json
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.dll
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\refint\Animales.dll
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.pdb
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\Animales.genruntimeconfig.cache
+C:\Users\salak301\Desktop\Sebastian-Pelaez-Animales\Animales\obj\Debug\net8.0\ref\Animales.dll
